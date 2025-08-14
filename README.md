@@ -1,4 +1,4 @@
-## Hi there 👋
+## 👋 Hey there! My name is Alyssa, a 2024 Business Economics alumni from the University of California, Irvine. I'm currently pursuing the JPMorgan Chase Data Analyst Certificate.
 
 <!--
 **alyssaguillermo/alyssaguillermo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
